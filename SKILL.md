@@ -46,11 +46,21 @@ Derive the minimum per strand as `ceil(sources * 1.5 / strands)`, so the writer 
    - At least `sources` distinct sources, cited inline as `[n]`, with a numbered list at the end: title, publisher/venue, date, URL.
    - Only sources dated on or after the cut-off and matching `types`; undated live vendor docs count as current. Drop anything older or excluded; if an old finding matters, cite an in-window source that reports it.
    - Structure: H1 title stating the conclusion, a bold **Bottom line** of 2–3 sentences, then H2 sections with bullet points and concrete, actionable recommendations for the `context`.
-   - Simple, readable technical English: read `~/.claude/skills/english/SKILL.md` and apply its **Rules** to the whole writeup while drafting, before the final word count. With another `language`, apply the same rules in that language.
+   - Simple, readable technical English: copy the **Writing style** section below into the prompt, to be applied to the whole writeup while drafting, before the final word count. With another `language`, apply the same rules in that language.
    - Write in the current state: no narration of earlier positions or corrections ("previously", "not X but Y", "corrected from").
    - Flag weaker sources (read only via excerpts, trade press, workshop papers) in its final report to you, not in the writeup.
-6. **Check.** Read the writeup. Confirm word count, source count, dates within the window, that every `[n]` resolves and that the text follows the `english` rules. Fix small issues with Edit; send big ones back to the writer once.
-7. **Deliver.** Send the file with `SendUserFile` if available. Then give a short summary, also following the `english` rules: path, word and source counts, 3–5 key conclusions, anything that changes advice given earlier in the conversation, and the weak spots.
+6. **Check.** Read the writeup. Confirm word count, source count, dates within the window, that every `[n]` resolves and that the text follows the **Writing style** rules. Fix small issues with Edit; send big ones back to the writer once.
+7. **Deliver.** Send the file with `SendUserFile` if available. Then give a short summary, also following the **Writing style** rules: path, word and source counts, 3–5 key conclusions, anything that changes advice given earlier in the conversation, and the weak spots.
+
+## Writing style
+
+- Start with the conclusion, then the support.
+- Short sentences, one idea each. Subject first, then verb. Active voice.
+- Common words. Keep necessary technical terms and explain each in a few words the first time.
+- No undefined abbreviations, invented labels, idioms, figures of speech or filler. Hedge only where the facts need it.
+- Say what something is and does, not what it is like.
+- Turn dense paragraphs into bullets, steps or tables.
+- Keep facts, numbers, names and code identifiers exactly as they are in the notes.
 
 ## Rules
 

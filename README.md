@@ -24,7 +24,3 @@ Only the question is required. [SKILL.md](SKILL.md) lists all parameters and the
 4. Checks word count, source count, dates and citations.
 
 The writeup goes to `writeups/<slug>.md` in the current directory, with the research notes next to it.
-
-## Companion skill
-
-The writing step reads style rules from a separate skill at `~/.claude/skills/english/SKILL.md`, which is not included here. Provide your own, or remove the references to it from `SKILL.md`.
