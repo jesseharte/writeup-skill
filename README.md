@@ -11,7 +11,9 @@ git clone https://github.com/jesseharte/writeup-skill.git ~/.claude/skills/write
 ## Use
 
 ```
-/writeup "How should we evaluate a RAG system in production?" words=800 sources=20 max_age=2y
+/writeup "Do four-day work weeks affect productivity?"
+/writeup "What caused the 1973 oil crisis?" words=800 sources=15 max_age=none
+/writeup "How should we evaluate a RAG system in production?" max_age=1y audience="senior engineers"
 ```
 
 Only the question is required. [SKILL.md](SKILL.md) lists all parameters and their defaults.
