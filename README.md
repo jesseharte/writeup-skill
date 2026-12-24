@@ -24,3 +24,7 @@ Only the question is required. [SKILL.md](SKILL.md) lists all parameters and the
 4. Checks word count, source count, dates and citations.
 
 The writeup goes to `writeups/<slug>.md` in the current directory, with the research notes next to it.
+
+## License
+
+[MIT](LICENSE)
